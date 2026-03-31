@@ -391,6 +391,11 @@ ul {
 /* end main3 */
 
 /* balance */
+#dashboard {
+    display: grid;
+    row-gap: 20px;
+}
+
 #dashboard .balance {
     display: flex;
     flex-direction: column;
