@@ -275,8 +275,11 @@ ul {
 #dashboard {
     padding: 1.5rem;
     background-color: var(--bg-main);
-    /* background-color: tan; */
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
 }
+
 
 .head {
     background-color: #F9FBFD;
@@ -391,10 +394,6 @@ ul {
 /* end main3 */
 
 /* balance */
-#dashboard {
-    display: grid;
-    row-gap: 20px;
-}
 
 #dashboard .balance {
     display: flex;
