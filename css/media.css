@@ -1,0 +1,246 @@
+@media screen and (min-width: 992px) {
+    .hide {
+        display: none;
+    }
+
+    /* side-bar */
+    #side-bar {
+        display: block;
+    }
+
+    /* parent-body */
+    #parent-body {
+        display: flex;
+        flex-direction: row;
+        justify-content: flex-start;
+    }
+
+    /* side-bar */
+    #side-bar {
+        width: 8%;
+        position: fixed;
+        top: 0;
+    }
+
+    /* #side-bar .logo-name {
+        display: none;
+    } */
+
+    /* dashboard */
+    #dashboard {
+        width: 92%;
+        margin-right: 8%;
+        display: grid;
+        row-gap: 1.875rem;
+        column-gap: 1.25rem;
+    }
+
+    /* main */
+    #dashboard .main {
+        grid-column-start: 1;
+        grid-column-end: 3;
+    }
+
+    #dashboard .main .head {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr) 4fr;
+    }
+
+    #dashboard .main .head .head2 {
+        justify-content: left;
+        order: 1;
+        column-gap: 10px;
+    }
+
+    #dashboard .main .head .head3 {
+        width: fit-content;
+        align-self: center;
+    }
+
+    .main .head2 .image {
+        column-gap: 10px;
+    }
+
+    .main .head2 p {
+        display: block;
+    }
+
+    /* balance */
+    #dashboard .balance {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        grid-column-start: 1;
+        grid-column-end: 3;
+    }
+
+    #dashboard .balance1 {
+        width: calc(33.333% - 1.25rem);
+    }
+
+    /* activtiy */
+    #dashboard .activtiy {
+        grid-column-start: 1;
+        grid-column-end: 2;
+
+    }
+
+    /* chart */
+    #dashboard .chart {
+        grid-column-start: 2;
+        grid-column-end: 3;
+        grid-row-start: 3;
+        grid-row-end: 4;
+    }
+
+    /* table */
+    .table table {
+        width: 100%;
+    }
+
+    .table {
+        grid-column-start: 1;
+        grid-column-end: 3;
+        /* grid-row-start: 3;
+        grid-row-end: 5; */
+        /* summary */
+    }
+
+    #dashboard .summary {
+        grid-column-start: 2;
+        grid-column-end: 3;
+        grid-row-start: 5;
+        grid-row-end: 6;
+    }
+}
+
+@media screen and (min-width: 1200px) {
+    .hide {
+        display: block;
+    }
+
+    /* side-bar */
+    #side-bar {
+        display: block;
+    }
+
+    /* parent-body */
+    #parent-body {
+        display: flex;
+        flex-direction: row;
+        justify-content: flex-start;
+    }
+
+    /* side-bar */
+    #side-bar {
+        width: 20%;
+        position: fixed;
+        top: 0;
+    }
+
+    /* dashboard */
+    #dashboard {
+        width: 80%;
+        margin-right: 20%;
+        display: grid;
+        row-gap: 1.875rem;
+        column-gap: 1.25rem;
+    }
+
+    #dashboard .main {
+        grid-column-start: 1;
+        grid-column-end: 4;
+    }
+
+    /* main */
+    #dashboard .main .head {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr) 5fr;
+    }
+
+    #dashboard .main .head .head2 {
+        justify-content: left;
+        order: 1;
+        column-gap: 10px;
+    }
+
+    #dashboard .main .head .head3 {
+        width: fit-content;
+        align-self: center;
+    }
+
+    .main .head2 .image {
+        column-gap: 10px;
+    }
+
+    .main .head2 p {
+        display: block;
+    }
+
+
+    /* balance */
+    #dashboard .balance {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        grid-column-start: 1;
+        grid-column-end: 4;
+    }
+
+    #dashboard .balance1 {
+        width: calc(33.333% - 1.25rem);
+    }
+
+    /* activtiy */
+    #dashboard .activtiy {
+        grid-column-start: 1;
+        grid-column-end: 2;
+
+    }
+
+    .table {
+        grid-column-start: 2;
+        grid-column-end: 4;
+        grid-row-start: 3;
+        grid-row-end: 5;
+    }
+
+    .table table {
+        width: 100%;
+    }
+
+    #dashboard .monthly-bill {
+        grid-column-start: 1;
+        grid-column-end: 2;
+        grid-row-start: 4;
+        grid-row-end: 5;
+    }
+
+    #dashboard .budget {
+        grid-column-start: 1;
+        grid-column-end: 2;
+        grid-row-start: 5;
+        grid-row-end: 7;
+    }
+
+    #dashboard .chart {
+        grid-column-start: 2;
+        grid-column-end: 3;
+        grid-row-start: 5;
+        grid-row-end: 6;
+    }
+
+    #dashboard .summary {
+        grid-column-start: 2;
+        grid-column-end: 3;
+        grid-row-start: 6;
+        grid-row-end: 7;
+    }
+
+    .credits {
+        grid-column-start: 3;
+        grid-column-end: 4;
+        grid-row-start: 5;
+        grid-row-end: 7;
+    }
+}
